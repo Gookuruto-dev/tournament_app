@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Gookuruto-dev/tournament_app_backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Gookuruto-dev/tournament_app_frontend.git
