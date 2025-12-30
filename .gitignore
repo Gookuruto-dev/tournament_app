@@ -1,0 +1,9 @@
+# Local scripts
+run_dev.ps1
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Submodules are tracked via .gitmodules, but we ignore the actual contents if they were somehow copied
+# However, usually we don't need to ignore them explicitly if they are initialized submodules.
